@@ -5,7 +5,7 @@
 Input, a Medium clone, is a website for users to share brief thoughts relating to video games, engage in light discussion, post comments.
 ***
 ## **MVP List**
-***
+---------------
 > ## 0.New account creation, log in, log out, and guest/demo login
 > ***
 >  * Users can sign up, log in, and log out.
