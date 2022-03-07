@@ -40,39 +40,39 @@ User Stories
         *   I can log out of my account and be redirected to a page displaying recent FauxTweets.
             *   So that I can easily log out to keep my information secure.
 
-[](#fauxtweets)FauxTweets
+[](#stories)Stories
 -------------------------
 
-### [](#create-fauxtweets)Create FauxTweets
+### [](#create-stories)Create Stories
 
-*   As a logged in user, I want to be able to post new FauxTweets.
-    *   When I'm on the `/new-fauxtweet` page:
-        *   I can write and submit a new FauxTweet.
+*   As a logged in user, I want to be able to post new story.
+    *   When I'm on the `/new-story` page:
+        *   I can write and submit a new story.
             *   So that I can share my thoughts and memes with my friends.
 
-### [](#viewing-fauxtweets)Viewing FauxTweets
+### [](#viewing-stories)Viewing Stories
 
-*   As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
+*   As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Stories.
     
-    *   When I'm on the `/fauxtweets` page:
-        *   I can view the ten most recently posted FauxTweets.
+    *   When I'm on the `/stories` page:
+        *   I can view the ten most recently posted Stories.
             *   So that I can read and interact with the thoughts and memes of my friends.
-*   As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
+*   As a logged in _or_ logged out user, I want to be able to view a specific Story and its associated comments and coin.
     
-    *   When I'm on the `/fauxtweets/:id` page:
-        *   I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-            *   So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+    *   When I'm on the `/stories/:id` page:
+        *   I can view the content of the Story, as well as the associated comments and Coins.
+            *   So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the comments.
 
-### [](#updating-fauxtweets)Updating FauxTweets
+### [](#updating-stories)Updating Stories
 
-*   As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-    *   When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-        *   I can click "Edit" to make permanent changes to FauxTweets I have posted.
-            *   So that I can fix any errors I make in my FauxTweets.
+*   As a logged in user, I want to be able to edit my Stories by clicking an Edit button associated with the Story anywhere that Story appears.
+    *   When I'm on the `/stories`, `/stories/:id`, or `/users/:id/stories` pages:
+        *   I can click "Edit" to make permanent changes to Stories I have posted.
+            *   So that I can fix any errors I make in my Stories.
 
-### [](#deleting-fauxtweets)Deleting FauxTweets
+### [](#deleting-stories)Deleting Stories
 
-*   As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-    *   When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-        *   I can click "Delete" to permanently delete a FauxTweet I have posted.
+*   As a logged in user, I want to be able to delete my Stories by clicking a Delete button associated with the Story anywhere that Story appears.
+    *   When I'm on the `/stories`, `/stories/:id`, or `/users/:id/stories` pages:
+        *   I can click "Delete" to permanently delete a Story I have posted.
             *   So that when I realize I shouldn't have publicly said something, I can easily remove it.
