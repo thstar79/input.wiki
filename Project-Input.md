@@ -6,7 +6,7 @@ Input, a Medium clone, is a website for users to share brief thoughts relating t
 ***
 ## **MVP List**
 ---------------
-    ## 0.New account creation, log in, log out, and guest/demo login
+>    ## 0.New account creation, log in, log out, and guest/demo login
 > ***
 >  * Users can sign up, log in, and log out.
 >  * Users can use a demo log in to try the site.
