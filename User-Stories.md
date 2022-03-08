@@ -76,3 +76,39 @@ User Stories
     *   When I'm on the `/stories`, `/stories/:id`, or `/users/:id/stories` pages:
         *   I can click "Delete" to permanently delete a Story I have posted.
             *   So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+[](#comments)Comments
+-------------------------
+
+### [](#create-comments)Create Comments
+
+*   As a logged in user, I want to be able to post new Comment on a Story.
+    *   When I'm on the `/stories/:id` page:
+        *   I can write and submit a new Comment.
+            *   So that I can share my thoughts and memes on a Story.
+
+### [](#viewing-comments)Viewing Comments
+
+*   As a logged in _or_ logged out user, I want to be able to view a list of comments on a Story.
+    
+    *   When I'm on the `/stories/:id` page:
+        *   I can view the ten most recently posted Comments.
+            *   So that I can read and interact with the thoughts and memes of my friends.
+*   As a logged in _or_ logged out user, I want to be able to view a specific Story and its associated comments and coin.
+    
+    *   When I'm on the `/stories/:id` page:
+        *   I can view ten most recently posted comments of a Story, and its Coins.
+
+### [](#updating-comments)Updating Comments
+
+*   As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the comment.
+    *   When I'm on the `/stories/:id` page:
+        *   I can click "Edit" to make permanent changes to comments I have posted.
+            *   So that I can fix any errors I make in my Stories.
+
+### [](#deleting-comments)Deleting Comments
+
+*   As a logged in user, I want to be able to delete my Comments by clicking a Delete button associated with the Comment.
+    *   When I'm on the  `/stories/:id` page:
+        *   I can click "Delete" to permanently delete a comment I have posted.
+            *   So that when I realize I shouldn't have publicly said something, I can easily remove it.
