@@ -47,8 +47,8 @@ User Stories
 
 *   As a logged in user, I want to be able to post new story.
     *   When I'm on the `/new-story` page:
-        *   I can write and submit a new story.
-            *   So that I can share my thoughts and memes with my friends.
+        *   I can write and submit a new story on a video game.
+            *   So that I can share my thoughts and memes regarding a video game with my friends.
 
 ### [](#viewing-stories)Viewing Stories
 
