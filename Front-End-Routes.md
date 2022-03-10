@@ -47,10 +47,15 @@ Routes from page:
 ### [](#stories)/stories
 
 This page displays all stories
+
 Route to page:
+
   *  GET /stories
+
 Routes from page:
+
   *  DELETE /stories
+
   *  PUT /stories
 
 ---------------
@@ -58,9 +63,13 @@ Routes from page:
 ### [](#stories)/stories/new
 
 This page displays all stories
+
 Route to page:
+
   *  GET /stories/new
+
 Routes from page:
+
   *  POST /stories
 
 ---------------
@@ -68,8 +77,13 @@ Routes from page:
 ### [](#stories)/stories/:id
 
 This page displays a story with matching id
+
 Route to page:
+
   *  GET /stories/:id
+
 Routes from page:
+
   *  DELETE /stories
+
   *  PUT /stories/:id
