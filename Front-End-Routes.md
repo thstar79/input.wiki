@@ -20,9 +20,9 @@ A navbar is displayed across all pages of the app, and contains links to:
 
 This page displays a log in form
 Route to page:
-    *    GET /users/login
+ *  GET /users/login
 Routes from page:
-    *    POST /users/login
+ *  POST /users/login
 
 ---------------
 
@@ -30,7 +30,7 @@ Routes from page:
 
 This page displays a sign up form
 Route to page:
-    *    GET /users/signup
+  *  GET /users/signup
 Routes from page:
-    *    POST /users/signup
+  *  POST /users/signup
 
