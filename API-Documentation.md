@@ -1,0 +1,11 @@
+# API-Routes
+This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
+
+## Comments
+- POST /api/comments
+* A logged in user may delete one of their own comments, removing it from the list of visible comments without causing a refresh/redirect. 
+- DELETE /api/comments/:id
+* A logged in user may update one of their own comments, updating it from the list of visible comments without causing a refresh/redirect.
+- UPDATE /api/comments/:id
+
+## Coins
