@@ -30,8 +30,7 @@ Input, a Medium clone, is a website for users to share brief thoughts relating t
 
 > ### 4. Likes ( Coins)
 > ***
->  * Users can give "Coins" (likes) as many times as users want
-
+>  * Users can give "Coins" (likes) MAX 50 times
 > ### 5. Bonus: Topics/categories
 > ***
 >  * Users can select topics and categories to attach to their stories
