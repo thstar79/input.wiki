@@ -118,5 +118,19 @@ User Stories
 
 *   As a logged in/out user, I want to be able to "give" coins (likes for other popular applications) as many as 50 times max to a story or a comment.
     *   When I'm on the `/stories/:id/comments` or `/stories/:id/` page:
-        *   I can write and submit a new comment on a story.
-            *   So that I can share my thoughts and memes regarding a story with others.
+        *   I can click on a coin icon and give coins a story/comment.
+
+### [](#delete-coins)add Coins
+
+*   As a logged in/out user, I want to be able to remove coins I gave (likes for other popular applications) to a story or a comment.
+    *   When I'm on the `/stories/:id/comments` or `/stories/:id/` page:
+        *   I can click on a button and remove the coins I gave to a story/comment.
+
+[](#follows-feeds) follows and feeds   [[BONUS]]
+-------------------------
+
+### [](#add-follows)follows & feeds
+
+*   As a logged in user, I want to be able to follow other users.
+    *   When I'm on the `/stories` page:
+        *   I want to be able to see stories that are prioritized by users that I follow
