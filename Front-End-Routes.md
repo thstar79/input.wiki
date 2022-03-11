@@ -100,8 +100,8 @@ Route to page:
 
 Routes from page:
 
-  *  DELETE /stories/:id/comments
-  *  PUT /stories/:id/comments
+  *  DELETE /stories/:id/comments/:id
+  *  PUT /stories/:id/comments/:id
 
 ---------------
 
