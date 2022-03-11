@@ -15,6 +15,10 @@ This web app uses the following API routes to dynamically update the page to cre
     - UPDATE /api/comments/:id
 
 ## coins
+* Users may see coins on the comment.
+
+    - GET /api/coins/comments/:id
+
 * A logged in user may give coins to a comment, adding them to the comment without causing a refresh/redirect.
 
     - POST /api/coins/comments/:id
