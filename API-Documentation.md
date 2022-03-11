@@ -12,7 +12,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged in user may update one of their own comments, updating it from the list of visible comments without causing a refresh/redirect.
 
-    - UPDATE /api/comments/:id
+    - PATCH /api/comments/:id
 
 ## coins
 * Users may see coins on the comment.
