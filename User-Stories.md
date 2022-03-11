@@ -46,7 +46,7 @@ User Stories
 ### [](#create-stories)Create Stories
 
 *   As a logged in user, I want to be able to post new story.
-    *   When I'm on the `/new-story` page:
+    *   When I'm on the `/stories/new` page:
         *   I can write and submit a new story on a video game.
             *   So that I can share my thoughts and memes regarding a video game with my friends.
 
@@ -66,13 +66,57 @@ User Stories
 ### [](#updating-stories)Updating Stories
 
 *   As a logged in user, I want to be able to edit my Stories by clicking an Edit button associated with the Story anywhere that Story appears.
-    *   When I'm on the `/stories`, `/stories/:id`, or `/users/:id/stories` pages:
+    *   When I'm on the `/stories` or `/stories/:id` pages:
         *   I can click "Edit" to make permanent changes to Stories I have posted.
             *   So that I can fix any errors I make in my Stories.
 
 ### [](#deleting-stories)Deleting Stories
 
 *   As a logged in user, I want to be able to delete my Stories by clicking a Delete button associated with the Story anywhere that Story appears.
-    *   When I'm on the `/stories`, `/stories/:id`, or `/users/:id/stories` pages:
+    *   When I'm on the `/stories` or `/stories/:id` pages:
         *   I can click "Delete" to permanently delete a Story I have posted.
             *   So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+
+[](#comments)Comments
+-------------------------
+
+### [](#create-comments)Create Comments
+
+*   As a logged in user, I want to be able to post new comment.
+    *   When I'm on the `/stories/:id/comments` page:
+        *   I can write and submit a new comment on a story.
+            *   So that I can share my thoughts and memes regarding a story with others.
+
+### [](#viewing-comments)Viewing Comments
+
+*   As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Stories.
+    *   I can view the content of the Story, as well as the associated comments and Coins. 
+    *   When I'm on the `/stories/:id/comments` page:
+        *   I can view the ten most recently posted comments.
+            *   So that I can read and interact with the thoughts and memes of others.
+
+### [](#updating-comments)Updating Comments
+
+*   As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the comment anywhere that comment appears.
+    *   When I'm on the `/stories/` or `/stories/:id/comments`  pages:
+        *   I can click "Edit" to make permanent changes to the comment I have posted.
+            *   So that I can fix any errors I make in my comment.
+
+### [](#deleting-comments)Deleting Comments
+
+*   As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment anywhere that comment appears.
+    *    When I'm on the `/stories/` or `/stories/:id/comments`  pages:
+        *   I can click "Delete" to permanently delete a comment I have posted.
+            *   So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+
+[](#coins)Coins
+-------------------------
+
+### [](#add-coins)add Coins
+
+*   As a logged in/out user, I want to be able to "give" coins (likes for other popular applications) as many as 50 times max to a story or a comment.
+    *   When I'm on the `/stories/:id/comments` or `/stories/:id/` page:
+        *   I can write and submit a new comment on a story.
+            *   So that I can share my thoughts and memes regarding a story with others.
