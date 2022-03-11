@@ -122,7 +122,7 @@ User Stories
 
 ### [](#delete-coins)add Coins
 
-*   As a logged in/out user, I want to be able to remove coins I gave (likes for other popular applications) to a story or a comment.
+*   As a logged in user, I want to be able to remove coins I gave (likes for other popular applications) to a story or a comment.
     *   When I'm on the `/stories/:id/comments` or `/stories/:id/` page:
         *   I can click on a button and remove the coins I gave to a story/comment.
 
