@@ -10,10 +10,13 @@
 
 ### **Wireframe Sign Up Page**
 ----------------------------
+![wireframe4](https://user-images.githubusercontent.com/93681149/157930608-688e2ab0-0d76-40bd-ae6b-d13cd26c9d0b.JPG)
 
 
 ### **Wireframe Log In Page**
 ----------------------------
+![wireframe5](https://user-images.githubusercontent.com/93681149/157930629-dfe29a2a-67aa-4b07-9fd9-149fe4f797fb.JPG)
+
 
 
 
