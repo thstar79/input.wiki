@@ -89,7 +89,7 @@ Routes from page:
   *  PUT /stories/:id
 ---------------
 
-### [](#comments)/stories/:id/comments
+### [](#comments)/stories/:id
 
 This page displays a story with matching id
 
