@@ -15,3 +15,18 @@ This web app uses the following API routes to dynamically update the page to cre
     - UPDATE /api/comments/:id
 
 ## Coins
+* A logged in user may give coins to a comment, adding them to the comment without causing a refresh/redirect.
+
+    - POST /api/coins/comments/:id
+
+* A logged in user may give coins to a story, adding them to the story without causing a refresh/redirect.
+
+    - POST /api/coins/stories/:id
+
+* A logged in user may delete coins from a comment, removing them from the comment without causing a refresh/redirect.
+
+    - DELETE /api/coins/comments/:id
+
+* A logged in user may delete coins from a story, removing them from the story without causing a refresh/redirect.
+
+    - DELETE /api/coins/stories/:id
