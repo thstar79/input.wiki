@@ -89,7 +89,7 @@ Routes from page:
   *  PUT /stories/:id
 ---------------
 
-### [](#comments)/stories/:id
+### [](#comments)/stories/:id/comments
 
 This page displays a story with matching id
 
@@ -103,3 +103,17 @@ Routes from page:
 
   *  PUT /stories/:id
 
+---------------
+
+### [](#comments)/stories/:id/comments
+
+This page displays comments for a specific story
+
+Route to page:
+
+  *  GET /stories/:id/comments
+
+Routes from page:
+
+  *  DELETE /stories/:id/comments
+  *  PUT /stories/:id/comments
