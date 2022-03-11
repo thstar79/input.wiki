@@ -87,3 +87,19 @@ Routes from page:
   *  DELETE /stories
 
   *  PUT /stories/:id
+---------------
+
+### [](#comments)/stories/:id
+
+This page displays a story with matching id
+
+Route to page:
+
+  *  GET /stories/:id
+
+Routes from page:
+
+  *  DELETE /stories
+
+  *  PUT /stories/:id
+
