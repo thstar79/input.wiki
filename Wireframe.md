@@ -1,6 +1,6 @@
 ### **Wireframe Landing Page**
 ----------------------------
-![wireframe1](https://user-images.githubusercontent.com/93681149/157925170-adcedc00-723d-43d2-b8d3-6a99a3fc8d87.JPG)
+![wireframe2](https://user-images.githubusercontent.com/93681149/157925459-e9e374ec-8b67-47bc-aff3-f678aeb6b7bd.JPG)
 
 
 ### **Wireframe Detailed **
