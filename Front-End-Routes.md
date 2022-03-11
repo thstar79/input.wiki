@@ -111,10 +111,6 @@ This page displays a list of games.
 
 Route to page:
 
-  *  GET /stories/:id/comments
+  *  GET /games
 
-Routes from page:
-
-  *  DELETE /stories/:id/comments
-  *  PUT /stories/:id/comments
 
