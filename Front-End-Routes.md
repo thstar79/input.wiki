@@ -102,3 +102,19 @@ Routes from page:
 
   *  DELETE /stories/:id/comments
   *  PUT /stories/:id/comments
+
+---------------
+
+### [](#games)/games [[BONUS]]
+
+This page displays a list of games.
+
+Route to page:
+
+  *  GET /stories/:id/comments
+
+Routes from page:
+
+  *  DELETE /stories/:id/comments
+  *  PUT /stories/:id/comments
+
