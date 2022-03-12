@@ -46,3 +46,39 @@
 | description   | integer   | not null                       |
 | genre         | integer   | not null                       |
 | releaseDate   | date      | not null                       |
+
+## `storyCoins`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| count         | integer   | not null                       |
+| story_id      | integer   | not null, foreign key          |
+| user_id       | integer   | not null, foreign key          |
+
+* `story_id` references `stories` table
+* `user_id` references `users` table
+
+## `commentCoins`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| count         | integer   | not null                       |
+| user_id       | integer   | not null, foreign key          |
+| comment_id    | integer   | not null, foreign key          |
+
+* `user_id` references `users` table
+* `comment_id` references `comments` table
+
+## `follows`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| followee      | integer   | not null, foreign key          |
+| follower      | integer   | not null, foreign key          |
+
+* `followee` references `users` table
+* `follower` references `users` table
+
