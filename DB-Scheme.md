@@ -42,9 +42,9 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| title         | integer   | not null                       |
-| description   | integer   | not null                       |
-| genre         | integer   | not null                       |
+| title         | string    | not null                       |
+| description   | text      | not null                       |
+| genre         | string    | not null                       |
 | releaseDate   | date      | not null                       |
 
 ## `storyCoins`
