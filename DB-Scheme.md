@@ -2,7 +2,7 @@
 
 # **Database Schema**
 
-## `users`
+## `Users`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
@@ -13,7 +13,7 @@
 | email       | string    | not null, unique          |
 | password    | string    | not null                  |
 
-## `stories`
+## `Stories`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -28,17 +28,17 @@
 * `user_id` references `users` table
 * `game_id` references `games` table
 
-## `comments`
+## `Comments`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| comment       | string    | not null              |
+| comment       | text      | not null              |
 | story_id      | integer   | not null, foreign key |
 
 * `story_id` references `stories` table
 
-## `games`
+## `Games`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -46,9 +46,9 @@
 | title         | string    | not null                       |
 | description   | text      | not null                       |
 | genre         | string    | not null                       |
-| releaseDate   | date      | not null                       |
+| releaseDate   | dateOnly  | not null                       |
 
-## `storyCoins`
+## `StoryCoins`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -60,19 +60,19 @@
 * `story_id` references `stories` table
 * `user_id` references `users` table
 
-## `commentCoins`
+## `CommentCoins`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | count         | integer   | not null                       |
-| user_id       | integer   | not null, foreign key          |
+| userId        | integer   | not null, foreign key          |
 | comment_id    | integer   | not null, foreign key          |
 
 * `user_id` references `users` table
 * `comment_id` references `comments` table
 
-## `follows`
+## `Follows`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
