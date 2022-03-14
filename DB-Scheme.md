@@ -21,12 +21,12 @@
 | title       | string    | not null              |
 | content     | text      | not null              |
 | topicType   | string    | not null              |
-| user_id     | integer   | not null, foreign key |
-| game_id     | integer   | not null, foreign key |
+| userId     | integer   | not null, foreign key |
+| gameId     | integer   | not null, foreign key |
 
 
-* `user_id` references `users` table
-* `game_id` references `games` table
+* `userId` references `users` table
+* `gameId` references `games` table
 
 ## `Comments`
 
@@ -34,9 +34,9 @@
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | comment       | text      | not null              |
-| story_id      | integer   | not null, foreign key |
+| storyId      | integer   | not null, foreign key |
 
-* `story_id` references `stories` table
+* `storyId` references `stories` table
 
 ## `Games`
 
@@ -46,7 +46,7 @@
 | title         | string    | not null                       |
 | description   | text      | not null                       |
 | genre         | string    | not null                       |
-| releaseDate   | dateOnly  | not null                       |
+| releaseDate   | date only | not null                       |
 
 ## `StoryCoins`
 
@@ -54,11 +54,11 @@
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | count         | integer   | not null                       |
-| story_id      | integer   | not null, foreign key          |
-| user_id       | integer   | not null, foreign key          |
+| storyId      | integer   | not null, foreign key          |
+| userId       | integer   | not null, foreign key          |
 
-* `story_id` references `stories` table
-* `user_id` references `users` table
+* `storyId` references `stories` table
+* `userId` references `users` table
 
 ## `CommentCoins`
 
@@ -69,8 +69,8 @@
 | userId        | integer   | not null, foreign key          |
 | comment_id    | integer   | not null, foreign key          |
 
-* `user_id` references `users` table
-* `comment_id` references `comments` table
+* `userId` references `users` table
+* `commentId` references `comments` table
 
 ## `Follows`
 
