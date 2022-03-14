@@ -1,6 +1,6 @@
 * npx sequelize model:generate --name User --attributes firstName:string,lastName:string,userName:string,email:string,password:string
 
-* npx sequelize model:generate --name Game --attributes title:string,description:text,genre:string,releaseDate:date
+* npx sequelize model:generate --name Game --attributes title:string,description:text,genre:string,releaseDate:dateOnly
 
 * npx sequelize model:generate --name Story --attributes title:string,info:text,topicType:string,userId:integer,gameId:integer
 ** userId => references: {model:Users}
