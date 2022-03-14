@@ -11,6 +11,7 @@
 | lastName    | string    | not null,                 |
 | userName    | string    | not null, unique          |
 | email       | string    | not null, unique          |
+| password    | string    | not null                  |
 
 ## `stories`
 
