@@ -2,7 +2,7 @@
 
 * npx sequelize model:generate --name Game --attributes title:string,description:text,genre:string,releaseDate:dateOnly
 
-* npx sequelize model:generate --name Story --attributes title:string,info:text,topicType:string,userId:integer,gameId:integer
+* npx sequelize model:generate --name Story --attributes title:string,content:text,topicType:string,userId:integer,gameId:integer
 ** userId => references: {model:Users}
 ** gameId => references: {model:Games}
 
