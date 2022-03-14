@@ -67,7 +67,7 @@
 | id            | integer   | not null, primary key          |
 | count         | integer   | not null                       |
 | userId        | integer   | not null, foreign key          |
-| comment_id    | integer   | not null, foreign key          |
+| commentId    | integer   | not null, foreign key          |
 
 * `userId` references `users` table
 * `commentId` references `comments` table
