@@ -76,7 +76,6 @@
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
 | followee      | integer   | not null, foreign key          |
 | follower      | integer   | not null, foreign key          |
 
