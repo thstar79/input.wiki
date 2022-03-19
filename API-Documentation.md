@@ -1,6 +1,15 @@
 # API-Routes
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
+## users
+* Get user information without causing a refresh/redirect.
+    
+    - GET /api/user/:id
+
+* Get N random user information without causing a refresh/redirect.
+    
+    - GET /api/users/random/:N
+
 ## storyComments
 * A logged in user may create a comment, adding it to the list of visible comments without causing a refresh/redirect.
 
@@ -34,3 +43,18 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user may delete coins from a story, removing them from the story without causing a refresh/redirect.
 
     - DELETE /api/coins/stories/:id
+
+## follows
+
+* A logged in user may see the list whom they follows without causing a refresh/redirect.
+
+    - GET /api/follows
+
+* A logged in user may follow/unfollow whom they want, adding them to the follows without causing a refresh/redirect.
+
+    - POST /api/follows
+
+* A logged in user may check if I am following the particular user without causing a refresh/redirect.
+
+    - POST /api/follows/isfollow
+
